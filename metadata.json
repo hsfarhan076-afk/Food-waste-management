@@ -1,0 +1,8 @@
+{
+  "name": "FreshGuard — Food Waste Reduction & Expiry Management",
+  "description": "Track food inventory, monitor upcoming expiry dates, coordinate surplus food donations, and measure food waste reduction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
